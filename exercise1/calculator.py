@@ -32,7 +32,7 @@ def subtract(a: Number, b: Number) -> Number:
         The result of a - b
     """
     return a - b
-    pass
+    pass 
 
 
 def multiply(a: Number, b: Number) -> Number:
